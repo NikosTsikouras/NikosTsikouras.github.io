@@ -64,7 +64,7 @@ h1 em{color:#25688c}
 .intro-actions{margin-bottom:24px}.button-primary{background:#1c5878;color:#fff}.button-primary:hover{background:#246f96}.button-quiet{border-color:#9cb3bf;color:#263b48}.button-quiet:hover{border-color:#23678b;color:#1d5f82}
 .profile-links{color:#607583}.dashboard{align-self:stretch}
 .top-cards{grid-template-columns:minmax(220px,.95fr) minmax(0,1.05fr);gap:14px;margin:0;height:330px}
-.profile-photo{height:330px;background:#e3ebef;border-radius:5px}.profile-photo img{object-position:63% 48%;filter:none;transform:none}
+.profile-photo{height:330px;background:#e3ebef;border-radius:5px}.profile-photo img{object-position:54% 25%;filter:none;transform:none}
 .news-card{height:330px;background:#fff;border:1px solid var(--line);border-radius:5px;padding:24px 23px}
 .news-card h2{font-size:32px;color:var(--ink);margin-bottom:18px}.news-card h2 span{display:none}
 .news-card li{grid-template-columns:1fr;gap:2px;border-top:1px solid var(--line);padding:13px 0;font-size:13px;line-height:1.38;color:#293c47}
