@@ -29,3 +29,11 @@ document.addEventListener('keydown', (event) => {
     mobileMenu.querySelector('summary').focus();
   }
 });
+
+const quote = document.querySelector('.hero-quote');
+quote.addEventListener('click', () => {
+  quote.setAttribute('aria-pressed', String(quote.getAttribute('aria-pressed') !== 'true'));
+});
+document.addEventListener('click', event => {
+  if (!quote.contains(event.target)) quote.setAttribute('aria-pressed', 'false');
+});
