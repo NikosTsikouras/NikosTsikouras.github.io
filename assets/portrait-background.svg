@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 0 776 800" preserveAspectRatio="none">
+  <!-- Match the displayed crop of the 800px portrait. Feather the silhouette at the edges. -->
+  <filter id="soft-edge">
+    <feGaussianBlur stdDeviation="2.5"/>
+  </filter>
+  <path fill="white" fill-rule="evenodd" filter="url(#soft-edge)" d="
+    M0 -20H820V820H0Z
+    M37 810 Q76 701 102 564
+    Q111 517 161 502 L278 459 Q302 435 316 422
+    L314 380 Q302 357 293 327
+    Q271 312 272 255 Q273 238 286 242
+    L286 188 Q275 123 307 87
+    Q345 41 426 42 Q477 44 518 91
+    Q560 139 541 146 L529 223 L532 252
+    Q546 251 540 282 Q541 319 521 345
+    L504 386 L505 401 Q523 408 535 435
+    Q602 460 699 479 Q737 484 754 523
+    Q783 585 810 706 V810Z"/>
+</svg>
