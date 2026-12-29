@@ -30,10 +30,9 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-const quote = document.querySelector('.hero-quote');
-quote.addEventListener('click', () => {
-  quote.setAttribute('aria-pressed', String(quote.getAttribute('aria-pressed') !== 'true'));
-});
+const quotes = document.querySelectorAll('.hero-quote');
 document.addEventListener('click', event => {
-  if (!quote.contains(event.target)) quote.setAttribute('aria-pressed', 'false');
+  const button = event.target.closest('.hero-quote');
+  const active = button?.getAttribute('aria-pressed') === 'false';
+  quotes.forEach(quote => quote.setAttribute('aria-pressed', String(active)));
 });
