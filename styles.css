@@ -256,13 +256,19 @@ h1 em{color:#25688c}
 @media(prefers-reduced-motion:no-preference){
   .hero-quote span,.mentors .advisor{transition:background-size .32s ease,color .2s}
 }
-.mentors:has(.hero-quote:is(:focus-visible,[aria-pressed=true]),.advisor:focus-visible) :is(.hero-quote span,.advisor){
+body:has(.hero-quote:is(:focus-visible,[aria-pressed=true]),.advisor:focus-visible) :is(.hero-quote span,.advisor){
   background-size:100% 60%;
   color:#164f70;
 }
 @media(hover:hover){
-  .mentors:has(.hero-quote:hover,.advisor:hover) :is(.hero-quote span,.advisor){
+  body:has(.hero-quote:hover,.advisor:hover) :is(.hero-quote span,.advisor){
     background-size:100% 60%;
     color:#164f70;
   }
 }
+
+.header-quote{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:16px;margin:0}
+.intro .hero-quote{margin:-11px 0 21px;font-size:18px;line-height:1.15}
+@media(min-width:1151px){.intro .hero-quote{display:none}}
+@media(max-width:1150px){.header-quote{display:none}}
+@media(max-width:620px){.intro .hero-quote{font-size:16px;margin:-9px 0 17px}}
